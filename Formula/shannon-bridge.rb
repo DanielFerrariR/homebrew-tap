@@ -10,8 +10,9 @@ class ShannonBridge < Formula
   depends_on "qrencode"
 
   def install
-    libexec.install "bridge/shannon-bridge", "bridge/cmux-bridge.mjs",
-                    "bridge/phone-browser.mjs", "bridge/cmux_json.py"
+    # Every bridge module, so a new one can't be left out; not the tests.
+    libexec.install "bridge/shannon-bridge", "bridge/cmux_json.py",
+                    *Dir["bridge/*.mjs"].reject { |f| f.end_with?(".test.mjs") }
     bin.write_exec_script libexec/"shannon-bridge"
   end
 
