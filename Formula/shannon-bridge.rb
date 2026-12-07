@@ -1,8 +1,8 @@
 class ShannonBridge < Formula
   desc "Lets the Shannon Android app reach cmux on your Mac over Tailscale"
   homepage "https://github.com/DanielFerrariR/shannon"
-  url "https://github.com/DanielFerrariR/shannon/archive/refs/tags/v1.0.29.tar.gz"
-  sha256 "80e38401f8ee2ddf4689c679b9e4b3fc89117ae4663fc942c10a55bb23ee43b3"
+  url "https://github.com/DanielFerrariR/shannon/archive/refs/tags/v1.0.30.tar.gz"
+  sha256 "7301ede6644345228919b2db4923df1e33188f7579004f11efc57a7933ee6df2"
   license "MIT"
 
   depends_on :macos
